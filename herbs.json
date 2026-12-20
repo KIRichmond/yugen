@@ -1,0 +1,574 @@
+[
+ {
+  "name": "Baobab",
+  "latin": "Adansonia digitata",
+  "photo": "",
+  "cat": "Africa",
+  "what": "A tree of the African savanna. The fruit pulp is dry, tangy and rich in vitamin C, and the leaves are eaten as a vegetable.",
+  "trad": "Traditionally eaten as a fruit and stirred into porridge and drinks across sub-Saharan Africa.",
+  "how": "Stir 1 tablespoon of baobab fruit powder into water, juice or porridge.",
+  "check": [
+   "Known allergy to plants in the mallow family, such as hibiscus or cotton."
+  ],
+  "extra": "Buy powdered fruit pulp from a supplier that states the origin.",
+  "tags": [
+   "Africa",
+   "Indigenous",
+   "Traditional use"
+  ]
+ },
+ {
+  "name": "Rooibos",
+  "latin": "Aspalathus linearis",
+  "photo": "",
+  "cat": "Africa",
+  "what": "A needle leaved shrub from the Cederberg in South Africa. Its red tea has no caffeine.",
+  "trad": "Traditionally brewed as a daily tea in South Africa, often with milk or honey.",
+  "how": "Steep 1 teaspoon in 250 ml boiling water for 5 to 10 minutes.",
+  "check": [
+   "Pregnancy and breastfeeding: few studies exist, so keep to ordinary tea amounts."
+  ],
+  "extra": "Caffeine free, so suitable for evenings.",
+  "tags": [
+   "Africa",
+   "Indigenous",
+   "Traditional use"
+  ]
+ },
+ {
+  "name": "African Wormwood",
+  "latin": "Artemisia afra",
+  "photo": "",
+  "cat": "Africa",
+  "what": "An aromatic bush of southern Africa with a very bitter taste.",
+  "trad": "Traditionally taken in small amounts as a bitter tea in southern African households.",
+  "how": "Use a small pinch of dried leaf in hot water for 3 to 5 minutes. Strain well. Keep to small amounts.",
+  "check": [
+   "Pregnancy, breastfeeding and young children.",
+   "Epilepsy, because wormwood contains thujone."
+  ],
+  "extra": "Keep to small, occasional amounts. The taste is strong and meant to be sipped, not drunk in large cups.",
+  "tags": [
+   "Africa",
+   "Indigenous",
+   "Traditional use"
+  ]
+ },
+ {
+  "name": "Pelargonium",
+  "latin": "Pelargonium sidoides",
+  "photo": "",
+  "cat": "Africa",
+  "what": "A South African geranium whose root has been used in traditional medicine for generations. Some extracts have been studied in clinical trials.",
+  "trad": "Traditionally used by Xhosa and Zulu healers as a root tea for coughs and chest colds.",
+  "how": "Simmer 1 teaspoon of dried root in 250 ml water for 10 minutes. Strain and sip.",
+  "check": [
+   "Autoimmune conditions, or taking immunosuppressants, as this root is traditionally used to stimulate immunity.",
+   "Pregnancy and breastfeeding."
+  ],
+  "extra": "Use short periods rather than daily long term.",
+  "tags": [
+   "Africa",
+   "Indigenous",
+   "Traditional use"
+  ]
+ },
+ {
+  "name": "Sutherlandia",
+  "latin": "Lessertia frutescens",
+  "photo": "",
+  "cat": "Africa",
+  "what": "A legume shrub of the Karoo, known in Afrikaans as the cancer bush. The name is historical and is not a claim about any condition.",
+  "trad": "Traditionally used in southern Africa as a general tonic and tea.",
+  "how": "Steep 1 teaspoon dried leaf in 250 ml hot water for 10 minutes.",
+  "check": [
+   "Pregnancy and breastfeeding.",
+   "Diabetes medicines, as it may affect blood sugar.",
+   "Immunosuppressants."
+  ],
+  "extra": "Research on this plant is limited. Do not use the name as a claim.",
+  "tags": [
+   "Africa",
+   "Indigenous",
+   "Traditional use"
+  ],
+  "body1": ""
+ },
+ {
+  "name": "Kigelia",
+  "latin": "Kigelia africana",
+  "photo": "",
+  "cat": "Africa",
+  "what": "The sausage tree of East and southern Africa. Its fruit and bark are used in traditional skin preparations.",
+  "trad": "Traditionally used on the skin in East and southern Africa. Internal use is not traditional practice.",
+  "how": "For skin use only: soak a small piece of dried bark in warm water for 20 minutes, cool, and apply.",
+  "check": [
+   "Do not take internally.",
+   "Pregnancy."
+  ],
+  "extra": "Patch test on a small area first.",
+  "tags": [
+   "Africa",
+   "Indigenous",
+   "Traditional use"
+  ]
+ },
+ {
+  "name": "Bush Tea",
+  "latin": "Lippia javanica",
+  "origin": "Southern and East Africa",
+  "photo": "",
+  "what": "An aromatic shrub of Southern and East Africa. The leaves are brewed into a tea, often called fever or bush tea.",
+  "trad": "Traditionally brewed in several Southern African communities, often for colds and general wellness.",
+  "how": "Steep 1 teaspoon dried leaves in 250 ml hot water for 5 minutes.",
+  "check": [
+   "You are pregnant or breastfeeding.",
+   "You take sedatives or other medicines, as interactions are not well studied."
+  ],
+  "extra": "Use properly dried leaves from a trusted supplier.",
+  "headline": "An aromatic shrub of Southern and East Africa",
+  "body1": "An aromatic shrub of Southern and East Africa. The leaves are brewed into a tea, often called fever or bush tea.",
+  "body2": "Traditionally brewed in several Southern African communities, often for colds and general wellness.",
+  "tags": [
+   "African",
+   "Traditional use",
+   "Interaction notes"
+  ]
+ },
+ {
+  "name": "African Basil",
+  "latin": "Ocimum gratissimum",
+  "origin": "East and West Africa",
+  "photo": "",
+  "what": "A clove scented basil grown across East and West Africa. Its leaves are used fresh in cooking and dried for tea.",
+  "trad": "Traditionally used as a food herb and tea in many African communities.",
+  "how": "Steep 1 teaspoon dried leaves in 250 ml hot water for 5 minutes, or use fresh leaves in cooking.",
+  "check": [
+   "You are pregnant. Avoid concentrated preparations.",
+   "You take diabetes medicines, as basil may lower blood sugar."
+  ],
+  "extra": "The essential oil is very strong. Do not take it by mouth at home.",
+  "headline": "A clove scented basil grown across East and West Africa",
+  "body1": "A clove scented basil grown across East and West Africa. Its leaves are used fresh in cooking and dried for tea.",
+  "body2": "Traditionally used as a food herb and tea in many African communities.",
+  "tags": [
+   "African",
+   "Traditional use",
+   "Interaction notes"
+  ]
+ },
+ {
+  "name": "Devil's Claw",
+  "latin": "Harpagophytum procumbens",
+  "origin": "Kalahari, Southern Africa",
+  "photo": "",
+  "what": "A tuber from the Kalahari region of Southern Africa, named for its hooked fruit.",
+  "trad": "Traditionally used by San and Khoi communities as a bitter remedy taken as a tea.",
+  "how": "Simmer 1 teaspoon dried root in 250 ml water for 10 minutes, then strain.",
+  "check": [
+   "You take blood thinners, as it may affect clotting.",
+   "You take diabetes medicines, as it may lower blood sugar.",
+   "You have gallstones or stomach ulcers.",
+   "You are pregnant. Avoid."
+  ],
+  "extra": "Credit the San and Khoi communities whenever you share this herb.",
+  "headline": "A tuber from the Kalahari region of Southern Africa, named for its hooked fruit.",
+  "body1": "A tuber from the Kalahari region of Southern Africa, named for its hooked fruit.",
+  "body2": "Traditionally used by San and Khoi communities as a bitter remedy taken as a tea.",
+  "tags": [
+   "African",
+   "Traditional use",
+   "Interaction notes"
+  ]
+ },
+ {
+  "name": "Turkey Tail",
+  "latin": "Trametes versicolor",
+  "photo": "media/herbs/turkey-tail.jpg",
+  "headline": "A bracket fungus that grows on fallen hardwood logs in temperate forests.",
+  "body1": "A bracket fungus that grows on fallen hardwood logs in temperate forests. The striped fans are easy to recognise once you have seen one.",
+  "body2": "Used in East Asian traditions as a hot water tea. In Japan a standardised extract (PSK) is used alongside conventional cancer treatment, which is a medical use and not a home remedy.",
+  "how": "Simmer 5g dried Turkey Tail in 500ml water for 20 minutes. Strain and drink as tea. Add fresh ginger and raw honey. Best on an empty stomach in the morning.",
+  "tags": [
+   "Fungi",
+   "Traditional use"
+  ],
+  "check": [
+   "You take immunosuppressant medicines, or have an autoimmune condition.",
+   "You are pregnant or breastfeeding.",
+   "You have any condition being treated by a specialist."
+  ],
+  "extra": "Only harvest mushrooms you can identify with certainty. Some lookalikes are inedible.",
+  "trad": "Used in East Asian traditions as a hot water tea. In Japan a standardised extract (PSK) is used alongside conventional cancer treatment, which is a medical use and not a home remedy.",
+  "what": "A bracket fungus that grows on fallen hardwood logs in temperate forests. The striped fans are easy to recognise once you have seen one."
+ },
+ {
+  "name": "Stinging Nettle",
+  "latin": "Urtica dioica",
+  "photo": "media/herbs/stinging-nettle.jpg",
+  "headline": "A perennial plant with leaves rich in minerals such as iron, calcium and magnesium.",
+  "body1": "A perennial plant with leaves rich in minerals such as iron, calcium and magnesium. The sting disappears once the leaves are cooked or dried.",
+  "body2": "Traditionally eaten as a spring food and drunk as a tea as a general tonic. It has a mild diuretic effect (it increases urine output).",
+  "how": "Blanch fresh nettle leaves 30 seconds to neutralise the sting. Use in soups and stews. Or steep 2 tsp dried nettle in hot water for 10 minutes for a mineral-rich daily tea.",
+  "tags": [
+   "Leaf",
+   "Traditional use"
+  ],
+  "check": [
+   "You take diuretics ('water tablets') or blood pressure medicines.",
+   "You take diabetes medicines, as nettle may lower blood sugar.",
+   "You take blood thinners such as warfarin.",
+   "You have heart or kidney disease."
+  ],
+  "extra": "Wear gloves when picking. Use young tops.",
+  "trad": "Traditionally eaten as a spring food and drunk as a tea as a general tonic. It has a mild diuretic effect (it increases urine output).",
+  "what": "A perennial plant with leaves rich in minerals such as iron, calcium and magnesium. The sting disappears once the leaves are cooked or dried."
+ },
+ {
+  "name": "Dandelion Root",
+  "latin": "Taraxacum officinale",
+  "photo": "media/herbs/dandelion-root.jpg",
+  "headline": "The whole plant is edible.",
+  "body1": "The whole plant is edible. The root is roasted and used as a coffee substitute, and the leaves are eaten in salads.",
+  "body2": "Traditionally used as a bitter digestive tonic and a mild diuretic. Dandelion leaf is high in potassium.",
+  "how": "Roast dandelion root at 200 degrees for 20 minutes until dark brown. Use as a coffee substitute. Or simmer 1 tsp fresh root in 300ml water for 15 minutes before meals.",
+  "tags": [
+   "Root",
+   "Traditional use"
+  ],
+  "check": [
+   "You take diuretics, or potassium-sparing medicines.",
+   "You take lithium.",
+   "You take blood thinners.",
+   "You have gallstones or a blocked bile duct.",
+   "You are allergic to ragweed, daisies or related plants."
+  ],
+  "extra": "Pick only from clean ground, away from roads and sprays.",
+  "trad": "Traditionally used as a bitter digestive tonic and a mild diuretic. Dandelion leaf is high in potassium.",
+  "what": "The whole plant is edible. The root is roasted and used as a coffee substitute, and the leaves are eaten in salads."
+ },
+ {
+  "name": "Ashwagandha",
+  "latin": "Withania somnifera",
+  "photo": "media/herbs/ashwagandha.jpg",
+  "headline": "A shrub whose root is used in Ayurvedic medicine.",
+  "body1": "A shrub whose root is used in Ayurvedic medicine. It is one of the most studied herbs for stress and sleep, though the studies are small and short.",
+  "body2": "Traditionally used as an 'adaptogen' to help the body cope with stress, taken daily in warm milk or as a powder.",
+  "how": "Take 300 to 500mg root extract daily with warm milk or water. Traditional: 1 tsp ashwagandha powder in warm almond milk with a pinch of cardamom and honey before bed.",
+  "tags": [
+   "Root",
+   "Traditional use"
+  ],
+  "check": [
+   "You are pregnant. Ashwagandha should be avoided in pregnancy.",
+   "You take thyroid medicine, as ashwagandha can raise thyroid hormone levels.",
+   "You take sedatives or sleeping tablets.",
+   "You take diabetes medicines or have an autoimmune condition.",
+   "You are planning surgery."
+  ],
+  "extra": "Choose a product that states its dose clearly.",
+  "trad": "Traditionally used as an 'adaptogen' to help the body cope with stress, taken daily in warm milk or as a powder.",
+  "what": "A shrub whose root is used in Ayurvedic medicine. It is one of the most studied herbs for stress and sleep, though the studies are small and short."
+ },
+ {
+  "name": "Lemon Balm",
+  "latin": "Melissa officinalis",
+  "photo": "media/herbs/lemon-balm.jpg",
+  "headline": "A lemon scented member of the mint family.",
+  "body1": "A lemon scented member of the mint family. The leaves make a light, pleasant tea.",
+  "body2": "Traditionally taken in the evening to help people wind down. It is one of the gentler calming herbs.",
+  "how": "Fresh or dried, steep a generous handful of leaves in hot water for 8 minutes. Do not boil as it destroys the volatile oils responsible for the calming effect. Drink in the evening.",
+  "tags": [
+   "Leaf",
+   "Traditional use"
+  ],
+  "check": [
+   "You take thyroid medicine.",
+   "You take sedatives or sleeping tablets.",
+   "You are planning surgery.",
+   "You are pregnant or breastfeeding."
+  ],
+  "extra": "Do not boil the leaves, which weakens the aroma and the active oils. Steep instead.",
+  "trad": "Traditionally taken in the evening to help people wind down. It is one of the gentler calming herbs.",
+  "what": "A lemon scented member of the mint family. The leaves make a light, pleasant tea."
+ },
+ {
+  "name": "Oat Straw",
+  "latin": "Avena sativa",
+  "photo": "media/herbs/oat-straw.jpg",
+  "headline": "The green tops of the oat plant, harvested before the grain forms.",
+  "body1": "The green tops of the oat plant, harvested before the grain forms. It is not oatmeal.",
+  "body2": "Traditionally used as a nourishing tea for nervous tiredness and poor sleep.",
+  "how": "Steep 2 tsp dried oat straw in 500ml hot water for minimum 20 minutes. An overnight cold infusion extracts more minerals. Drink 2 cups daily for at least 3 weeks.",
+  "tags": [
+   "Grass",
+   "Traditional use"
+  ],
+  "check": [
+   "You have coeliac disease. Oat straw is not grain, but it can be contaminated with grain. Buy from a supplier that states it is free of grain contamination.",
+   "You are pregnant. Read the notes on this herb."
+  ],
+  "extra": "Steep for at least 20 minutes for a richer infusion.",
+  "trad": "Traditionally used as a nourishing tea for nervous tiredness and poor sleep.",
+  "what": "The green tops of the oat plant, harvested before the grain forms. It is not oatmeal."
+ },
+ {
+  "name": "Elderflower",
+  "latin": "Sambucus nigra",
+  "photo": "media/herbs/elderflower.jpg",
+  "headline": "The flower clusters of the elder tree, picked in late spring.",
+  "body1": "The flower clusters of the elder tree, picked in late spring. The flowers are the part used in tea and cordial.",
+  "body2": "Traditionally used in teas and cordials during colds and in the cold season.",
+  "how": "Collect fresh elderflowers in spring. Steep in hot water with lemon and honey for a potent immune tea. Make elderflower cordial with flowers, water, sugar, lemon, simmer and strain. One glass daily through cold season.",
+  "tags": [
+   "Flower",
+   "Traditional use"
+  ],
+  "check": [
+   "You are pregnant or breastfeeding.",
+   "You take diabetes medicines, as elderflower may affect blood sugar.",
+   "You take immunosuppressants."
+  ],
+  "extra": "Only the flowers are used. Raw or unripe berries, leaves, bark and seeds contain compounds that can make you unwell. Cooked, ripe berries are safe in food.",
+  "trad": "Traditionally used in teas and cordials during colds and in the cold season.",
+  "what": "The flower clusters of the elder tree, picked in late spring. The flowers are the part used in tea and cordial."
+ },
+ {
+  "name": "Moringa",
+  "latin": "Moringa oleifera",
+  "photo": "media/herbs/moringa.jpg",
+  "headline": "A tree whose leaves are eaten as food and made into tea or powder.",
+  "body1": "A tree whose leaves are eaten as food and made into tea or powder. The leaves are rich in vitamins and minerals.",
+  "body2": "Traditionally eaten across Africa and South Asia as a nutritious food and tonic.",
+  "how": "Add 1 tsp dried moringa leaf powder to warm water, smoothies or soups. Fresh leaves can be lightly steamed and eaten as a vegetable. Start with small amounts and build up. the nutrient density is high and the body adjusts.",
+  "tags": [
+   "Leaf",
+   "Africa",
+   "Traditional use"
+  ],
+  "check": [
+   "You take diabetes or blood pressure medicines.",
+   "You take thyroid medicine.",
+   "You are pregnant. Moringa root and bark have been used traditionally to bring on labour, so avoid them in pregnancy.",
+   "You have a bleeding disorder or take blood thinners."
+  ],
+  "extra": "Use the leaves only. The root, bark, seed and flower contain compounds that are not safe in large amounts.",
+  "trad": "Traditionally eaten across Africa and South Asia as a nutritious food and tonic.",
+  "what": "A tree whose leaves are eaten as food and made into tea or powder. The leaves are rich in vitamins and minerals."
+ },
+ {
+  "name": "Basil",
+  "latin": "Ocimum basilicum",
+  "photo": "media/herbs/basil.jpg",
+  "headline": "The familiar kitchen herb.",
+  "body1": "The familiar kitchen herb. Fresh leaves add flavour and small amounts of nutrients to food.",
+  "body2": "Traditionally used as a tea and in cooking in Ayurvedic and Mediterranean traditions.",
+  "how": "Eat fresh basil daily. add generously to salads, eggs, soups and grains. For a therapeutic preparation, blend a large handful of fresh basil with warm water and drink as a tea. Do not heat above 60 degrees or you destroy the volatile oils.",
+  "tags": [
+   "Herb",
+   "Traditional use"
+  ],
+  "check": [
+   "You take blood thinners. Basil contains vitamin K, which affects how warfarin works, so keep your intake steady.",
+   "You are pregnant and considering medicinal amounts."
+  ],
+  "extra": "Basil essential oil is very concentrated and should not be taken by mouth at home.",
+  "trad": "Traditionally used as a tea and in cooking in Ayurvedic and Mediterranean traditions.",
+  "what": "The familiar kitchen herb. Fresh leaves add flavour and small amounts of nutrients to food."
+ },
+ {
+  "name": "Oregano",
+  "latin": "Origanum vulgare",
+  "photo": "media/herbs/oregano.jpg",
+  "headline": "A herb whose leaves are used fresh or dried in cooking.",
+  "body1": "A herb whose leaves are used fresh or dried in cooking. Wild oregano is often stronger in flavour than shop bought.",
+  "body2": "Traditionally used as a tea during colds and coughs, and in folk medicine as a general remedy.",
+  "how": "Use fresh or dried wild oregano liberally in cooking. For therapeutic use, steep 2 tsp fresh or 1 tsp dried oregano in 300ml hot water for 10 minutes. Drink twice daily during illness. Oregano oil is more concentrated. 1 to 2 drops in water, not more.",
+  "tags": [
+   "Herb",
+   "Traditional use"
+  ],
+  "check": [
+   "You take blood thinners.",
+   "You take diabetes medicines, as oregano may lower blood sugar.",
+   "You are pregnant or breastfeeding and considering medicinal amounts."
+  ],
+  "extra": "Oregano essential oil is highly concentrated. Do not take it by mouth without professional advice.",
+  "trad": "Traditionally used as a tea during colds and coughs, and in folk medicine as a general remedy.",
+  "what": "A herb whose leaves are used fresh or dried in cooking. Wild oregano is often stronger in flavour than shop bought."
+ },
+ {
+  "name": "Sage",
+  "latin": "Salvia officinalis",
+  "photo": "media/herbs/sage.jpg",
+  "headline": "A grey green herb used in cooking and as a tea and gargle for sore throats.",
+  "body1": "A grey green herb used in cooking and as a tea and gargle for sore throats.",
+  "body2": "Traditionally used as a tea and gargle for sore throats and for hot flushes in some traditions.",
+  "how": "Steep 4 to 5 fresh sage leaves in hot water for 8 minutes. Do not boil. Drink once daily. For throat infections, use as a gargle. Fresh sage in cooking counts. add generously to roasted vegetables, beans and grains. Consistent daily use over 4 to 6 weeks is where cognitive benefits emerge.",
+  "tags": [
+   "Herb",
+   "Traditional use"
+  ],
+  "check": [
+   "You have epilepsy or take anti-seizure medicines. Sage contains thujone, which can affect the nervous system at high doses.",
+   "You take diabetes medicines, as sage may lower blood sugar.",
+   "You are pregnant or breastfeeding."
+  ],
+  "extra": "Keep to culinary amounts or a single cup a day. Avoid long term high dose use.",
+  "trad": "Traditionally used as a tea and gargle for sore throats and for hot flushes in some traditions.",
+  "what": "A grey green herb used in cooking and as a tea and gargle for sore throats."
+ },
+ {
+  "name": "Neem",
+  "latin": "Azadirachta indica",
+  "photo": "media/herbs/neem.jpg",
+  "headline": "A tree from South Asia with bitter leaves and seeds, central to Ayurvedic traditions.",
+  "body1": "A tree from South Asia with bitter leaves and seeds, central to Ayurvedic traditions.",
+  "body2": "Traditionally used in skin preparations and as a bitter tonic. Neem leaves are used in some folk remedies.",
+  "how": "For internal use, steep 5 to 7 fresh or dried neem leaves in hot water for 10 minutes. Drink on an empty stomach in the morning. Bitter taste is medicinal. do not add sweetener. For skin use, grind fresh leaves into a paste and apply directly. Start with small amounts internally as neem is potent.",
+  "tags": [
+   "Tree",
+   "Ayurveda",
+   "Traditional use"
+  ],
+  "check": [
+   "You are pregnant, breastfeeding, or planning to become pregnant.",
+   "You are caring for an infant or young child. Neem oil is not safe for babies.",
+   "You take diabetes medicines, as neem may lower blood sugar.",
+   "You have liver disease."
+  ],
+  "extra": "Do not use neem oil on babies or young children. Keep internal use to small amounts and only with professional advice.",
+  "trad": "Traditionally used in skin preparations and as a bitter tonic. Neem leaves are used in some folk remedies.",
+  "what": "A tree from South Asia with bitter leaves and seeds, central to Ayurvedic traditions."
+ },
+ {
+  "name": "Peppermint",
+  "latin": "Mentha x piperita",
+  "photo": "",
+  "headline": "A hybrid mint with leaves that give a cooling, familiar flavour.",
+  "body1": "A hybrid mint with leaves that give a cooling, familiar flavour. Easy to grow in a pot.",
+  "body2": "Traditionally drunk as a tea after meals for wind and bloating.",
+  "how": "Steep 1 teaspoon dried or 6 fresh leaves in 250 ml hot water for 5 minutes. Drink after meals.",
+  "tags": [
+   "Herb",
+   "Traditional use"
+  ],
+  "check": [
+   "You get heartburn or reflux, as peppermint can make it worse.",
+   "You have gallstones or a hiatus hernia.",
+   "You are giving it to a young child."
+  ],
+  "extra": "Peppermint oil is strong. Do not take it by mouth at home.",
+  "trad": "Traditionally drunk as a tea after meals for wind and bloating.",
+  "what": "A hybrid mint with leaves that give a cooling, familiar flavour. Easy to grow in a pot."
+ },
+ {
+  "name": "Chamomile",
+  "latin": "Matricaria chamomilla",
+  "photo": "",
+  "headline": "A daisy like flower with a sweet, apple scent.",
+  "body1": "A daisy like flower with a sweet, apple scent. The flowers are dried for tea.",
+  "body2": "Traditionally drunk in the evening to help people relax and sleep.",
+  "how": "Steep 1 teaspoon dried flowers, or 2 teaspoons fresh, in 250 ml hot water for 5 to 10 minutes, covered.",
+  "tags": [
+   "Flower",
+   "Traditional use"
+  ],
+  "check": [
+   "You are allergic to ragweed, daisies or related plants.",
+   "You take warfarin or other blood thinners.",
+   "You take sedatives or sleeping tablets.",
+   "You are pregnant."
+  ],
+  "extra": "Stop and seek help if you have a reaction such as swelling or breathing difficulty.",
+  "trad": "Traditionally drunk in the evening to help people relax and sleep.",
+  "what": "A daisy like flower with a sweet, apple scent. The flowers are dried for tea."
+ },
+ {
+  "name": "Rosemary",
+  "latin": "Salvia rosmarinus",
+  "photo": "",
+  "headline": "A woody evergreen herb with needle like leaves and a strong scent.",
+  "body1": "A woody evergreen herb with needle like leaves and a strong scent. Common in Mediterranean cooking.",
+  "body2": "Traditionally used in cooking and as a tea for digestion and to lift the mood.",
+  "how": "Use fresh sprigs in cooking. For tea, steep 1 teaspoon dried leaves in 250 ml hot water for 10 minutes.",
+  "tags": [
+   "Herb",
+   "Traditional use"
+  ],
+  "check": [
+   "You have epilepsy.",
+   "You have high blood pressure, or take blood pressure medicines.",
+   "You are pregnant.",
+   "You take blood thinners."
+  ],
+  "extra": "Rosemary essential oil is concentrated. Do not take it by mouth at home.",
+  "trad": "Traditionally used in cooking and as a tea for digestion and to lift the mood.",
+  "what": "A woody evergreen herb with needle like leaves and a strong scent. Common in Mediterranean cooking."
+ },
+ {
+  "name": "Thyme",
+  "latin": "Thymus vulgaris",
+  "photo": "",
+  "headline": "A small aromatic herb with tiny leaves.",
+  "body1": "A small aromatic herb with tiny leaves. Used widely in cooking.",
+  "body2": "Traditionally used as a tea for coughs and sore throats.",
+  "how": "Steep 1 teaspoon dried thyme in 250 ml hot water for 10 minutes. Cover to keep the oils in.",
+  "tags": [
+   "Herb",
+   "Traditional use"
+  ],
+  "check": [
+   "You take blood thinners, as thyme contains vitamin K.",
+   "You are pregnant and considering medicinal amounts.",
+   "You are giving it to a young child in large amounts."
+  ],
+  "extra": "Thyme essential oil is very strong. Do not take it by mouth at home.",
+  "trad": "Traditionally used as a tea for coughs and sore throats.",
+  "what": "A small aromatic herb with tiny leaves. Used widely in cooking."
+ },
+ {
+  "name": "Calendula",
+  "latin": "Calendula officinalis",
+  "photo": "",
+  "headline": "A bright orange flower, also called pot marigold.",
+  "body1": "A bright orange flower, also called pot marigold. The petals are used in teas and skin preparations.",
+  "body2": "Traditionally used on the skin for minor scrapes and irritation, and as a herbal tea.",
+  "how": "For a skin infusion, steep dried petals in warm water for 15 minutes, cool, and dab on minor skin irritation. Patch test first.",
+  "tags": [
+   "Flower",
+   "Traditional use"
+  ],
+  "check": [
+   "You are allergic to daisies or related plants.",
+   "You are pregnant. Check before internal use.",
+   "You have broken or very sore skin. Read the notes on this herb."
+  ],
+  "extra": "Stop if the skin reddens or itches.",
+  "trad": "Traditionally used on the skin for minor scrapes and irritation, and as a herbal tea.",
+  "what": "A bright orange flower, also called pot marigold. The petals are used in teas and skin preparations."
+ },
+ {
+  "name": "Hibiscus",
+  "latin": "Hibiscus sabdariffa",
+  "photo": "",
+  "headline": "A deep red flower whose calyces make a tart, red tea.",
+  "body1": "A deep red flower whose calyces make a tart, red tea. Common in East Africa and the Caribbean.",
+  "body2": "Traditionally drunk cold or hot as a refreshing tea.",
+  "how": "Steep 1 to 2 teaspoons dried hibiscus calyces in 250 ml hot water for 5 to 10 minutes. Serve hot or cold, lightly sweetened if you wish.",
+  "tags": [
+   "Flower",
+   "Africa",
+   "Traditional use"
+  ],
+  "check": [
+   "You have low blood pressure, or take blood pressure medicines, as hibiscus can lower blood pressure.",
+   "You take diabetes medicines.",
+   "You are pregnant.",
+   "You take paracetamol. Large amounts of hibiscus may affect how the liver handles it."
+  ],
+  "extra": "Drink in moderate amounts.",
+  "trad": "Traditionally drunk cold or hot as a refreshing tea.",
+  "what": "A deep red flower whose calyces make a tart, red tea. Common in East Africa and the Caribbean."
+ }
+]
