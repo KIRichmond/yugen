@@ -1598,7 +1598,7 @@ footer{background:#080808;color:rgba(232,228,216,.75);padding:64px 24px 40px}
 @keyframes sheen{to{background-position:200% center}}
 .herb-badge img{animation:float 7s ease-in-out infinite}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
 
 /* JOURNAL LAYOUT */
 .blog-grid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;background:none;border:0;margin-top:24px}
@@ -1671,6 +1671,14 @@ footer{background:#080808;color:rgba(232,228,216,.75);padding:64px 24px 40px}
 .blog-read-more{color:var(--gold);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
 .blog-card.tucked{display:none!important}
 #blog.expanded .blog-card.tucked{display:flex!important}
+/* TEXT IS ALWAYS VISIBLE, whatever the phone's motion setting */
+.hero .hero-eyebrow,.hero h1,.hero .hero-sub,.hero .hero-divider,.hero .hero-desc{opacity:1!important;transform:none!important;animation:none!important}
+.section.active,#assess-intro,#assess-form,#assess-results{opacity:1!important}
+.hero-eyebrow,.hero h1,.hero-sub,.hero-divider,.hero-desc{opacity:1!important;animation:none!important;transform:none!important}
+.hero-divider{width:48px;height:1px}
+/* OPENING ALWAYS VISIBLE */
+.hero>*:not(.hero-photo){opacity:1!important;animation:none!important;transform:none!important;position:relative;z-index:1}
+.hero-photo{z-index:0}
 </style>
 </head>
 <body><nav aria-label="Main navigation">
@@ -1680,7 +1688,7 @@ footer{background:#080808;color:rgba(232,228,216,.75);padding:64px 24px 40px}
     <li><a href="#herbs">Herb of the Week</a></li>
     <li><a href="shop/">Apothecary</a></li>
     <li><a href="#gallery">Gallery</a></li>
-    <li><a href="assessment/">Assessment</a></li>
+    <li><a href="#" onclick="openAssessOverlay();return false;">Assessment</a></li>
     <li><a href="#blog">Journal</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -1802,7 +1810,7 @@ footer{background:#080808;color:rgba(232,228,216,.75);padding:64px 24px 40px}
     <div id="symptom-panel" class="card" style="display:none;max-width:640px;margin:0 auto 40px;text-align:left;"></div>
     <div class="symptoms-cta">
       <p>If three or more of these describe your life right now, your body is asking for something different. Not another program. A real conversation about what is actually happening.</p>
-      <a href="assessment/" class="btn-primary" style="background:var(--gold);color:var(--bg);">Follow The Rabbit</a>
+      <a href="#" class="btn-primary" onclick="openAssessOverlay();return false;" style="background:var(--gold);color:var(--bg);">Follow The Rabbit</a>
     </div>
   </div>
 </section>
@@ -1995,6 +2003,383 @@ footer{background:#080808;color:rgba(232,228,216,.75);padding:64px 24px 40px}
     <div id="blog-post-content"></div>
   </div>
 </div>
+<!-- ASSESSMENT EMBEDDED -->
+<!-- ASSESSMENT OVERLAY -->
+<div class="assess-overlay" id="assess-overlay"><button class="assess-overlay-close" type="button" onclick="closeAssessOverlay()">✕</button>
+  
+  <section id="assessment-section" style="padding:0;background:var(--bg);">
+  <div style="max-width:680px;margin:0 auto;padding:0 24px 80px;">
+<div class="container">
+
+  <!-- INTRO -->
+  <div id="assess-intro">
+    <div class="header">
+      <div class="header-eyebrow">Yūgen · Speak Life · Free</div>
+      <h1>See yourself<br><em>clearly.</em></h1>
+      <div class="divider"></div>
+      <p>Most health programs tell you what to do. This assessment asks the right questions. and reflects back what's actually going on with you.</p>
+    </div>
+
+    <div class="intro-cards">
+      <div class="intro-card">
+        <div class="intro-card-icon">🪞</div>
+        <h4>Honest reflection</h4>
+        <p>No generic scores. A real picture of where you are and why.</p>
+      </div>
+      <div class="intro-card">
+        <div class="intro-card-icon">🌱</div>
+        <h4>Your reality, not a template</h4>
+        <p>Takes your environment, history and patterns into account.</p>
+      </div>
+      <div class="intro-card">
+        <div class="intro-card-icon">🎯</div>
+        <h4>A clear starting point</h4>
+        <p>Know what to focus on first. and what's already working for you.</p>
+      </div>
+    </div>
+
+    <button class="btn btn-primary" onclick="startAssessment()" style="font-size:1rem; padding: 14px 40px;">Begin the assessment</button>
+    <p class="disclaimer">Takes about 8–10 minutes. Your answers are private and never stored.</p>
+  </div>
+
+  <!-- ASSESSMENT -->
+  <div id="assess-form" style="display:none;">
+
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span id="section-label">Section 1 of 5</span>
+        <span id="pct-label">0%</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progress-fill"></div>
+      </div>
+    </div>
+
+    <!-- SECTION 1: Body Right Now -->
+    <div class="section active" id="s1">
+      <div class="section-header">
+        <div class="section-number">Section 01. Your Body</div>
+        <h2>How your body feels right now</h2>
+        <p>Not goals. Not what you wish was different. Just honest current reality. the starting line.</p>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">01</span> When you wake up in the morning, what best describes how you feel?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q1','a')"><span class="option-dot"></span>Rested and ready. I feel good most mornings</div>
+          <div class="option" onclick="chooseOption(this,'q1','b')"><span class="option-dot"></span>Okay, but it takes me a while to get going</div>
+          <div class="option" onclick="chooseOption(this,'q1','c')"><span class="option-dot"></span>Tired. no matter how long I sleep I wake up drained</div>
+          <div class="option" onclick="chooseOption(this,'q1','d')"><span class="option-dot"></span>In pain or stiff. my body doesn't feel recovered</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">02</span> How would you describe your energy across the day?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q2','a')"><span class="option-dot"></span>Consistent. I have steady energy most of the day</div>
+          <div class="option" onclick="chooseOption(this,'q2','b')"><span class="option-dot"></span>Peaks and crashes. good then suddenly flat</div>
+          <div class="option" onclick="chooseOption(this,'q2','c')"><span class="option-dot"></span>Low overall. everything feels like an effort</div>
+          <div class="option" onclick="chooseOption(this,'q2','d')"><span class="option-dot"></span>Unpredictable. I never know what kind of day I'll have</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">03</span> How does your digestion feel most of the time?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q3','a')"><span class="option-dot"></span>Fine. no real issues</div>
+          <div class="option" onclick="chooseOption(this,'q3','b')"><span class="option-dot"></span>Bloated or uncomfortable fairly regularly</div>
+          <div class="option" onclick="chooseOption(this,'q3','c')"><span class="option-dot"></span>Noticeably affected by what I eat</div>
+          <div class="option" onclick="chooseOption(this,'q3','d')"><span class="option-dot"></span>A real problem. I think about it often</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">04</span> How much physical discomfort or pain are you carrying day-to-day?</label>
+        <div class="scale-wrap" id="q4-scale">
+          <button class="scale-btn" onclick="selectScale('q4',1,this)">1</button>
+          <button class="scale-btn" onclick="selectScale('q4',2,this)">2</button>
+          <button class="scale-btn" onclick="selectScale('q4',3,this)">3</button>
+          <button class="scale-btn" onclick="selectScale('q4',4,this)">4</button>
+          <button class="scale-btn" onclick="selectScale('q4',5,this)">5</button>
+        </div>
+        <div class="scale-labels"><span>None at all</span><span>Constant & limiting</span></div>
+      </div>
+
+      <div class="nav">
+        <span></span>
+        <button class="btn btn-primary" onclick="nextSection(2)">Continue →</button>
+      </div>
+    </div>
+
+    <!-- SECTION 2: Environment -->
+    <div class="section" id="s2">
+      <div class="section-header">
+        <div class="section-number">Section 02. Your World</div>
+        <h2>The reality of your life right now</h2>
+        <p>What you have access to matters. A plan that ignores your actual environment isn't a plan. it's a fantasy.</p>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">05</span> How would you honestly describe your relationship with food access and preparation?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q5','a')"><span class="option-dot"></span>I have full control. I cook most of my meals</div>
+          <div class="option" onclick="chooseOption(this,'q5','b')"><span class="option-dot"></span>Mixed. sometimes I cook, often I don't have time or energy</div>
+          <div class="option" onclick="chooseOption(this,'q5','c')"><span class="option-dot"></span>Limited. budget, access, or time makes good food hard</div>
+          <div class="option" onclick="chooseOption(this,'q5','d')"><span class="option-dot"></span>Dependent on others or eating out most of the time</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">06</span> When it comes to movement, what does your daily life actually look like?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q6','a')"><span class="option-dot"></span>Mostly sitting. desk work, commuting, very little movement</div>
+          <div class="option" onclick="chooseOption(this,'q6','b')"><span class="option-dot"></span>Moderate. some walking, light activity</div>
+          <div class="option" onclick="chooseOption(this,'q6','c')"><span class="option-dot"></span>Physically demanding work. I move a lot but not by choice</div>
+          <div class="option" onclick="chooseOption(this,'q6','d')"><span class="option-dot"></span>Intentionally active. I exercise regularly</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">07</span> What does your support environment look like?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q7','a')"><span class="option-dot"></span>Supportive. people around me encourage healthy habits</div>
+          <div class="option" onclick="chooseOption(this,'q7','b')"><span class="option-dot"></span>Neutral. no one interferes but no one helps either</div>
+          <div class="option" onclick="chooseOption(this,'q7','c')"><span class="option-dot"></span>Subtly difficult. habits at home make it harder</div>
+          <div class="option" onclick="chooseOption(this,'q7','d')"><span class="option-dot"></span>Actively working against me. I'm doing this alone or against resistance</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">08</span> How much real time do you have each day for yourself?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q8','a')"><span class="option-dot"></span>Plenty. I have space in my day</div>
+          <div class="option" onclick="chooseOption(this,'q8','b')"><span class="option-dot"></span>30–60 minutes if I protect it</div>
+          <div class="option" onclick="chooseOption(this,'q8','c')"><span class="option-dot"></span>Very little. most days I'm running on empty time-wise</div>
+          <div class="option" onclick="chooseOption(this,'q8','d')"><span class="option-dot"></span>Almost none. I'm stretched across responsibilities constantly</div>
+        </div>
+      </div>
+
+      <div class="nav">
+        <button class="btn btn-secondary" onclick="prevSection(1)">← Back</button>
+        <button class="btn btn-primary" onclick="nextSection(3)">Continue →</button>
+      </div>
+    </div>
+
+    <!-- SECTION 3: History with change -->
+    <div class="section" id="s3">
+      <div class="section-header">
+        <div class="section-number">Section 03. Your History</div>
+        <h2>What's happened before this moment</h2>
+        <p>The past isn't failure. it's information. What worked, what didn't, and why tells us everything about what to do next.</p>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">09</span> Have you tried to change your health before? What happened?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q9','a')"><span class="option-dot"></span>Yes. started strong but slowly stopped. Life got in the way.</div>
+          <div class="option" onclick="chooseOption(this,'q9','b')"><span class="option-dot"></span>Yes. got results but couldn't maintain them long-term</div>
+          <div class="option" onclick="chooseOption(this,'q9','c')"><span class="option-dot"></span>Yes. tried many things and none of them really worked for me</div>
+          <div class="option" onclick="chooseOption(this,'q9','d')"><span class="option-dot"></span>Not really. this feels like the first serious attempt</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">10</span> When you think about things you've tried. exercise, diets, programs. what actually felt right even briefly?</label>
+        <textarea id="q10" placeholder="Take a moment with this one. Even small things count. a morning walk, cooking one meal, a week that felt different..." rows="3"></textarea>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">11</span> What usually causes you to stop or give up on a health routine?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q11','a')"><span class="option-dot"></span>Results come too slowly. I lose faith it's working</div>
+          <div class="option" onclick="chooseOption(this,'q11','b')"><span class="option-dot"></span>Life interrupts. stress, events, responsibilities take over</div>
+          <div class="option" onclick="chooseOption(this,'q11','c')"><span class="option-dot"></span>The plan doesn't fit my real life. too rigid or unrealistic</div>
+          <div class="option" onclick="chooseOption(this,'q11','d')"><span class="option-dot"></span>I lose motivation. the initial spark fades and I don't know how to restart</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">12</span> How capable do you feel right now of making and sustaining a change?</label>
+        <div class="scale-wrap" id="q12-scale">
+          <button class="scale-btn" onclick="selectScale('q12',1,this)">1</button>
+          <button class="scale-btn" onclick="selectScale('q12',2,this)">2</button>
+          <button class="scale-btn" onclick="selectScale('q12',3,this)">3</button>
+          <button class="scale-btn" onclick="selectScale('q12',4,this)">4</button>
+          <button class="scale-btn" onclick="selectScale('q12',5,this)">5</button>
+        </div>
+        <div class="scale-labels"><span>Not at all ready</span><span>Completely ready</span></div>
+      </div>
+
+      <div class="nav">
+        <button class="btn btn-secondary" onclick="prevSection(2)">← Back</button>
+        <button class="btn btn-primary" onclick="nextSection(4)">Continue →</button>
+      </div>
+    </div>
+
+    <!-- SECTION 4: Mind & Motivation -->
+    <div class="section" id="s4">
+      <div class="section-header">
+        <div class="section-number">Section 04. Your Mind</div>
+        <h2>What drives and blocks you beneath the surface</h2>
+        <p>Most programs skip this entirely. We don't. The mind and body are not separate. this is where real change starts or stops.</p>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">13</span> When you imagine being genuinely well. physically, mentally, energetically. what does that feel like to you?</label>
+        <textarea id="q13" placeholder="Don't think about it too hard. What's the first image or feeling that comes up?" rows="3"></textarea>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">14</span> Honestly. what do you think keeps you from being there?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q14','a')"><span class="option-dot"></span>I don't fully believe I can get there</div>
+          <div class="option" onclick="chooseOption(this,'q14','b')"><span class="option-dot"></span>I know what to do but can't make myself do it consistently</div>
+          <div class="option" onclick="chooseOption(this,'q14','c')"><span class="option-dot"></span>External circumstances. my life makes it genuinely hard</div>
+          <div class="option" onclick="chooseOption(this,'q14','d')"><span class="option-dot"></span>I'm not sure. that's part of why I'm here</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">15</span> How do you typically respond to stress in your body?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q15','a')"><span class="option-dot"></span>I eat more. food becomes comfort or escape</div>
+          <div class="option" onclick="chooseOption(this,'q15','b')"><span class="option-dot"></span>I eat less. I lose appetite and forget to nourish myself</div>
+          <div class="option" onclick="chooseOption(this,'q15','c')"><span class="option-dot"></span>I stop moving. exercise is the first thing to go</div>
+          <div class="option" onclick="chooseOption(this,'q15','d')"><span class="option-dot"></span>I feel it physically. tension, pain, sleep disruption</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">16</span> How kind are you to yourself when you fall short of your own expectations?</label>
+        <div class="scale-wrap" id="q16-scale">
+          <button class="scale-btn" onclick="selectScale('q16',1,this)">1</button>
+          <button class="scale-btn" onclick="selectScale('q16',2,this)">2</button>
+          <button class="scale-btn" onclick="selectScale('q16',3,this)">3</button>
+          <button class="scale-btn" onclick="selectScale('q16',4,this)">4</button>
+          <button class="scale-btn" onclick="selectScale('q16',5,this)">5</button>
+        </div>
+        <div class="scale-labels"><span>Very hard on myself</span><span>Very compassionate</span></div>
+      </div>
+
+      <div class="nav">
+        <button class="btn btn-secondary" onclick="prevSection(3)">← Back</button>
+        <button class="btn btn-primary" onclick="nextSection(5)">Continue →</button>
+      </div>
+    </div>
+
+    <!-- SECTION 5: Patterns -->
+    <div class="section" id="s5">
+      <div class="section-header">
+        <div class="section-number">Section 05. Your Patterns</div>
+        <h2>The habits running quietly in the background</h2>
+        <p>Most of what we do, we do automatically. These questions surface what's happening without you noticing it.</p>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">17</span> How would you describe your relationship with food overall?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q17','a')"><span class="option-dot"></span>Healthy. I eat mostly well and don't think about it much</div>
+          <div class="option" onclick="chooseOption(this,'q17','b')"><span class="option-dot"></span>Complicated. I know what's good but don't always do it</div>
+          <div class="option" onclick="chooseOption(this,'q17','c')"><span class="option-dot"></span>Emotional. food is tied to my mood, stress, or reward</div>
+          <div class="option" onclick="chooseOption(this,'q17','d')"><span class="option-dot"></span>Neglectful. I don't prioritize it and often eat poorly by default</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">18</span> How much water do you drink in a typical day?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q18','a')"><span class="option-dot"></span>Plenty. I'm consistently well hydrated</div>
+          <div class="option" onclick="chooseOption(this,'q18','b')"><span class="option-dot"></span>Sometimes. inconsistent, depends on the day</div>
+          <div class="option" onclick="chooseOption(this,'q18','c')"><span class="option-dot"></span>Not much. mostly coffee, tea, or other drinks</div>
+          <div class="option" onclick="chooseOption(this,'q18','d')"><span class="option-dot"></span>Very little. I rarely think about it</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">19</span> When something good starts working. a routine, a habit, a feeling. what tends to happen?</label>
+        <div class="options">
+          <div class="option" onclick="chooseOption(this,'q19','a')"><span class="option-dot"></span>I build on it naturally. progress motivates me</div>
+          <div class="option" onclick="chooseOption(this,'q19','b')"><span class="option-dot"></span>I self-sabotage. something in me resists when things go well</div>
+          <div class="option" onclick="chooseOption(this,'q19','c')"><span class="option-dot"></span>I get comfortable and stop pushing. plateau is where I settle</div>
+          <div class="option" onclick="chooseOption(this,'q19','d')"><span class="option-dot"></span>External things interrupt before I can sustain it</div>
+        </div>
+      </div>
+
+      <div class="question">
+        <label><span class="q-num">20</span> Finally. what would genuinely changing your health give you that you don't have right now?</label>
+        <textarea id="q20" placeholder="Be honest with yourself here. Not the answer that sounds right. the real one." rows="3"></textarea>
+      </div>
+
+      <div class="nav">
+        <button class="btn btn-secondary" onclick="prevSection(4)">← Back</button>
+        <button class="btn btn-primary" onclick="showResults()" style="padding: 12px 32px;">See my results →</button>
+      </div>
+    </div>
+
+  </div><!-- end #assessment -->
+
+  <!-- RESULTS -->
+  <div id="assess-results" style="display:none;">
+    <div class="result-header">
+      <div class="header-eyebrow">Yūgen · Your Personal Profile</div>
+      <h2>Here's what we see<br><em>in you.</em></h2>
+      <div class="divider"></div>
+      <p class="result-intro" id="result-intro-text"></p>
+    </div>
+
+    <div class="mirror-wrap">
+      <p class="mirror-text" id="mirror-text"></p>
+    </div>
+
+    <div class="profile-section">
+      <div class="profile-label">What's working for you</div>
+      <div id="strengths-container"></div>
+    </div>
+
+    <div class="profile-section">
+      <div class="profile-label">Where your real work is</div>
+      <div id="challenges-container"></div>
+    </div>
+
+    <div class="profile-section">
+      <div class="profile-label">Your recommended focus. in order</div>
+      <ul class="priority-list" id="priority-list"></ul>
+    </div>
+
+    <div class="cta-box">
+      <h3>Want to go deeper with Yūgen?</h3>
+      <p>This assessment gives you a starting point. Real change happens in conversation. working with your specific situation, your body, your environment. Not a template. Not a program. A real human approach.</p>
+      <div id="assess-contact" style="display:none;max-width:420px;margin:0 auto 14px;text-align:left;">
+        <label style="display:block;font-size:.85rem;color:#b9b5a8;margin:8px 0 4px;">Your first name</label>
+        <input id="assess-name" type="text" autocomplete="given-name" style="width:100%;padding:11px 12px;background:#0b0b0a;color:#ebe7db;border:1px solid #2c2c27;border-radius:10px;font:inherit;">
+        <label style="display:block;font-size:.85rem;color:#b9b5a8;margin:8px 0 4px;">Email or WhatsApp number, so Yūgen can reply</label>
+        <input id="assess-reach" type="text" autocomplete="email" style="width:100%;padding:11px 12px;background:#0b0b0a;color:#ebe7db;border:1px solid #2c2c27;border-radius:10px;font:inherit;">
+        <input id="assess-website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+        <label style="display:flex;gap:8px;align-items:flex-start;font-size:.85rem;color:#b9b5a8;margin-top:10px;"><input id="assess-consent" type="checkbox" style="width:auto;margin-top:4px;"><span>I agree that Yūgen stores my answers to reply to me. I can ask for them to be deleted at any time. <a href="privacy.html" target="_blank" rel="noopener noreferrer" style="color:#c8a456;">Privacy policy</a></span></label>
+      </div>
+      <button class="btn btn-primary" style="font-size:0.95rem; padding:13px 32px;" onclick="sendAssessmentEmail()">Send my answers and book a free conversation</button>
+      <button class="btn btn-secondary" style="font-size:0.85rem; padding:11px 26px; margin-top:10px;" onclick="copyAssessmentAnswers()">Copy my answers</button>
+      <p class="cta-note" id="assess-send-note"></p>
+      <p class="cta-note">No obligation. No program to buy. Just an honest conversation about where you are and what's possible for you.</p>
+    </div>
+
+
+    
+    </div>
+
+  </div><!-- end #results -->
+
+</div><!-- end container -->
+
+</div>
+</section>
+</div>
+
+
+<!-- FOOTER -->
+
+
+
 <footer id="contact">
   <div class="footer-grid">
     <div class="footer-brand">
@@ -2007,7 +2392,7 @@ footer{background:#080808;color:rgba(232,228,216,.75);padding:64px 24px 40px}
       <ul>
         <li><a href="#philosophy">Philosophy</a></li>
         <li><a href="#herbs">Herb of the Week</a></li>
-        <li><a href="assessment/">Free Assessment</a></li>
+        <li><a href="#" onclick="openAssessOverlay();return false;">Free Assessment</a></li>
         <li><a href="#blog">Journal</a></li>
         <li><a href="https://instagram.com/yugenspeak" target="_blank" rel="noopener noreferrer">Instagram</a></li>
       </ul>
@@ -2015,7 +2400,7 @@ footer{background:#080808;color:rgba(232,228,216,.75);padding:64px 24px 40px}
     <div class="footer-col">
       <h4>Begin</h4>
       <ul>
-        <li><a href="assessment/">Take the assessment</a></li>
+        <li><a href="#" onclick="openAssessOverlay();return false;">Take the assessment</a></li>
         <li><a href="#guide">Subscribe</a></li>
         <li><a href="mailto:yugen9@proton.me">Book a conversation</a></li>
         <li><a href="mailto:yugen9@proton.me">Contact</a></li>
@@ -2065,7 +2450,7 @@ footer{background:#080808;color:rgba(232,228,216,.75);padding:64px 24px 40px}
       <ul>
         <li><a href="#philosophy">Philosophy</a></li>
         <li><a href="#herbs">Herb of the Week</a></li>
-        <li><a href="assessment/">Free Assessment</a></li>
+        <li><a href="#" onclick="openAssessOverlay();return false;">Free Assessment</a></li>
         <li><a href="#blog">Journal</a></li>
         <li><a href="https://instagram.com/yugenspeak" target="_blank" rel="noopener noreferrer">Instagram</a></li>
       </ul>
@@ -2073,7 +2458,7 @@ footer{background:#080808;color:rgba(232,228,216,.75);padding:64px 24px 40px}
     <div class="footer-col">
       <h4>Begin</h4>
       <ul>
-        <li><a href="assessment/">Take the assessment</a></li>
+        <li><a href="#" onclick="openAssessOverlay();return false;">Take the assessment</a></li>
         <li><a href="#guide">Subscribe</a></li>
         <li><a href="mailto:yugen9@proton.me">Book a conversation</a></li>
         <li><a href="mailto:yugen9@proton.me">Contact</a></li>
@@ -2469,10 +2854,10 @@ function copyAssessmentAnswers() {
 }
 
 
-function openAssessOverlay(){ if(!document.getElementById('assess-overlay')){ window.location.href = 'assessment/'; return; }
+function openAssessOverlay(){
   { var _o = document.getElementById('assess-overlay'); if(_o) _o.classList.add('open'); }
   document.body.style.overflow='hidden';
-  setTimeout(startAssessment, 200);
+  setTimeout(function(){ startAssessment(); var f=document.getElementById('s1'); if(f){ f.style.display='block'; f.classList.add('active'); } }, 50);
 }
 function closeAssessOverlay(){
   { var _o = document.getElementById('assess-overlay'); if(_o) _o.classList.remove('open'); }
@@ -2598,7 +2983,7 @@ if(document.readyState === 'loading') document.addEventListener('DOMContentLoade
 
 /* ── ASSESSMENT LINKS: any link to #assessment-section opens the pop-up ── */
 document.addEventListener('click', function(e){
-  var a = e.target.closest ? e.target.closest('a[href="assessment/"]') : null;
+  var a = e.target.closest ? e.target.closest('a[href="#" onclick="openAssessOverlay();return false;"]') : null;
   if(!a) return;
   e.preventDefault();
   openAssessOverlay();
@@ -2880,6 +3265,19 @@ buildMarquee();
   new MutationObserver(function(){ tuck(); }).observe(grid, {childList: true});
   var search = document.getElementById('j-search');
   if(search) search.addEventListener('input', function(){ if(search.value.trim()) sec.classList.add('expanded'); });
+})();
+
+// ASSESSMENT: opening it always shows the first question.
+(function(){
+  var open = window.openAssessOverlay;
+  window.openAssessOverlay = function(){
+    var o = document.getElementById('assess-overlay'); if(!o) return;
+    o.classList.add('open'); document.body.style.overflow = 'hidden'; o.scrollTop = 0;
+    var it = document.getElementById('assess-intro'), f = document.getElementById('assess-form'), r = document.getElementById('assess-results'), s1 = document.getElementById('s1');
+    if(it) it.style.display = 'none'; if(r) r.style.display = 'none'; if(f) f.style.display = 'block';
+    document.querySelectorAll('#assess-form .section').forEach(function(x){ x.style.display = 'none'; x.classList.remove('active'); });
+    if(s1){ s1.style.display = 'block'; s1.classList.add('active'); }
+  };
 })();
 </script>
 
