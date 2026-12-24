@@ -1,119 +1,5 @@
 [
  {
-  "name": "Baobab",
-  "latin": "Adansonia digitata",
-  "photo": "",
-  "cat": "Africa",
-  "what": "A tree of the African savanna. The fruit pulp is dry, tangy and rich in vitamin C, and the leaves are eaten as a vegetable.",
-  "trad": "Traditionally eaten as a fruit and stirred into porridge and drinks across sub-Saharan Africa.",
-  "how": "Stir 1 tablespoon of baobab fruit powder into water, juice or porridge.",
-  "check": [
-   "Known allergy to plants in the mallow family, such as hibiscus or cotton."
-  ],
-  "extra": "Buy powdered fruit pulp from a supplier that states the origin.",
-  "tags": [
-   "Africa",
-   "Indigenous",
-   "Traditional use"
-  ]
- },
- {
-  "name": "Rooibos",
-  "latin": "Aspalathus linearis",
-  "photo": "",
-  "cat": "Africa",
-  "what": "A needle leaved shrub from the Cederberg in South Africa. Its red tea has no caffeine.",
-  "trad": "Traditionally brewed as a daily tea in South Africa, often with milk or honey.",
-  "how": "Steep 1 teaspoon in 250 ml boiling water for 5 to 10 minutes.",
-  "check": [
-   "Pregnancy and breastfeeding: few studies exist, so keep to ordinary tea amounts."
-  ],
-  "extra": "Caffeine free, so suitable for evenings.",
-  "tags": [
-   "Africa",
-   "Indigenous",
-   "Traditional use"
-  ]
- },
- {
-  "name": "African Wormwood",
-  "latin": "Artemisia afra",
-  "photo": "",
-  "cat": "Africa",
-  "what": "An aromatic bush of southern Africa with a very bitter taste.",
-  "trad": "Traditionally taken in small amounts as a bitter tea in southern African households.",
-  "how": "Use a small pinch of dried leaf in hot water for 3 to 5 minutes. Strain well. Keep to small amounts.",
-  "check": [
-   "Pregnancy, breastfeeding and young children.",
-   "Epilepsy, because wormwood contains thujone."
-  ],
-  "extra": "Keep to small, occasional amounts. The taste is strong and meant to be sipped, not drunk in large cups.",
-  "tags": [
-   "Africa",
-   "Indigenous",
-   "Traditional use"
-  ]
- },
- {
-  "name": "Pelargonium",
-  "latin": "Pelargonium sidoides",
-  "photo": "",
-  "cat": "Africa",
-  "what": "A South African geranium whose root has been used in traditional medicine for generations. Some extracts have been studied in clinical trials.",
-  "trad": "Traditionally used by Xhosa and Zulu healers as a root tea for coughs and chest colds.",
-  "how": "Simmer 1 teaspoon of dried root in 250 ml water for 10 minutes. Strain and sip.",
-  "check": [
-   "Autoimmune conditions, or taking immunosuppressants, as this root is traditionally used to stimulate immunity.",
-   "Pregnancy and breastfeeding."
-  ],
-  "extra": "Use short periods rather than daily long term.",
-  "tags": [
-   "Africa",
-   "Indigenous",
-   "Traditional use"
-  ]
- },
- {
-  "name": "Sutherlandia",
-  "latin": "Lessertia frutescens",
-  "photo": "",
-  "cat": "Africa",
-  "what": "A legume shrub of the Karoo, known in Afrikaans as the cancer bush. The name is historical and is not a claim about any condition.",
-  "trad": "Traditionally used in southern Africa as a general tonic and tea.",
-  "how": "Steep 1 teaspoon dried leaf in 250 ml hot water for 10 minutes.",
-  "check": [
-   "Pregnancy and breastfeeding.",
-   "Diabetes medicines, as it may affect blood sugar.",
-   "Immunosuppressants."
-  ],
-  "extra": "Research on this plant is limited. Do not use the name as a claim.",
-  "tags": [
-   "Africa",
-   "Indigenous",
-   "Traditional use"
-  ],
-  "body1": ""
- },
- {
-  "name": "Kigelia",
-  "latin": "Kigelia africana",
-  "photo": "",
-  "cat": "Africa",
-  "what": "The sausage tree of East and southern Africa. Its fruit and bark are used in traditional skin preparations.",
-  "trad": "Traditionally used on the skin in East and southern Africa. Internal use is not traditional practice.",
-  "how": "For skin use only: soak a small piece of dried bark in warm water for 20 minutes, cool, and apply.",
-  "check": [
-   "Do not take internally.",
-   "Pregnancy."
-  ],
-  "extra": "Patch test on a small area first.",
-  "tags": [
-   "Africa",
-   "Indigenous",
-   "Traditional use"
-  ]
- },
- {
   "name": "Bush Tea",
   "latin": "Lippia javanica",
   "origin": "Southern and East Africa",
@@ -136,6 +22,24 @@
   ]
  },
  {
+  "name": "Baobab",
+  "latin": "Adansonia digitata",
+  "photo": "",
+  "cat": "Africa",
+  "what": "A tree of the African savanna. The fruit pulp is dry, tangy and rich in vitamin C, and the leaves are eaten as a vegetable.",
+  "trad": "Traditionally eaten as a fruit and stirred into porridge and drinks across sub-Saharan Africa.",
+  "how": "Stir 1 tablespoon of baobab fruit powder into water, juice or porridge.",
+  "check": [
+   "Known allergy to plants in the mallow family, such as hibiscus or cotton."
+  ],
+  "extra": "Buy powdered fruit pulp from a supplier that states the origin.",
+  "tags": [
+   "Tradition: African",
+   "Tradition: Indigenous",
+   "Traditional use"
+  ]
+ },
+ {
   "name": "African Basil",
   "latin": "Ocimum gratissimum",
   "origin": "East and West Africa",
@@ -155,6 +59,24 @@
    "African",
    "Traditional use",
    "Interaction notes"
+  ]
+ },
+ {
+  "name": "Rooibos",
+  "latin": "Aspalathus linearis",
+  "photo": "",
+  "cat": "Africa",
+  "what": "A needle leaved shrub from the Cederberg in South Africa. Its red tea has no caffeine.",
+  "trad": "Traditionally brewed as a daily tea in South Africa, often with milk or honey.",
+  "how": "Steep 1 teaspoon in 250 ml boiling water for 5 to 10 minutes.",
+  "check": [
+   "Pregnancy and breastfeeding: few studies exist, so keep to ordinary tea amounts."
+  ],
+  "extra": "Caffeine free, so suitable for evenings.",
+  "tags": [
+   "Tradition: African",
+   "Tradition: Indigenous",
+   "Traditional use"
   ]
  },
  {
@@ -182,6 +104,25 @@
   ]
  },
  {
+  "name": "African Wormwood",
+  "latin": "Artemisia afra",
+  "photo": "",
+  "cat": "Africa",
+  "what": "An aromatic bush of southern Africa with a very bitter taste.",
+  "trad": "Traditionally taken in small amounts as a bitter tea in southern African households.",
+  "how": "Use a small pinch of dried leaf in hot water for 3 to 5 minutes. Strain well. Keep to small amounts.",
+  "check": [
+   "Pregnancy, breastfeeding and young children.",
+   "Epilepsy, because wormwood contains thujone."
+  ],
+  "extra": "Keep to small, occasional amounts. The taste is strong and meant to be sipped, not drunk in large cups.",
+  "tags": [
+   "Tradition: African",
+   "Tradition: Indigenous",
+   "Traditional use"
+  ]
+ },
+ {
   "name": "Turkey Tail",
   "latin": "Trametes versicolor",
   "photo": "media/herbs/turkey-tail.jpg",
@@ -201,6 +142,25 @@
   "extra": "Only harvest mushrooms you can identify with certainty. Some lookalikes are inedible.",
   "trad": "Used in East Asian traditions as a hot water tea. In Japan a standardised extract (PSK) is used alongside conventional cancer treatment, which is a medical use and not a home remedy.",
   "what": "A bracket fungus that grows on fallen hardwood logs in temperate forests. The striped fans are easy to recognise once you have seen one."
+ },
+ {
+  "name": "Pelargonium",
+  "latin": "Pelargonium sidoides",
+  "photo": "",
+  "cat": "Africa",
+  "what": "A South African geranium whose root has been used in traditional medicine for generations. Some extracts have been studied in clinical trials.",
+  "trad": "Traditionally used by Xhosa and Zulu healers as a root tea for coughs and chest colds.",
+  "how": "Simmer 1 teaspoon of dried root in 250 ml water for 10 minutes. Strain and sip.",
+  "check": [
+   "Autoimmune conditions, or taking immunosuppressants, as this root is traditionally used to stimulate immunity.",
+   "Pregnancy and breastfeeding."
+  ],
+  "extra": "Use short periods rather than daily long term.",
+  "tags": [
+   "Tradition: African",
+   "Tradition: Indigenous",
+   "Traditional use"
+  ]
  },
  {
   "name": "Stinging Nettle",
@@ -223,6 +183,27 @@
   "extra": "Wear gloves when picking. Use young tops.",
   "trad": "Traditionally eaten as a spring food and drunk as a tea as a general tonic. It has a mild diuretic effect (it increases urine output).",
   "what": "A perennial plant with leaves rich in minerals such as iron, calcium and magnesium. The sting disappears once the leaves are cooked or dried."
+ },
+ {
+  "name": "Sutherlandia",
+  "latin": "Lessertia frutescens",
+  "photo": "",
+  "cat": "Africa",
+  "what": "A legume shrub of the Karoo, known in Afrikaans as the cancer bush. The name is historical and is not a claim about any condition.",
+  "trad": "Traditionally used in southern Africa as a general tonic and tea.",
+  "how": "Steep 1 teaspoon dried leaf in 250 ml hot water for 10 minutes.",
+  "check": [
+   "Pregnancy and breastfeeding.",
+   "Diabetes medicines, as it may affect blood sugar.",
+   "Immunosuppressants."
+  ],
+  "extra": "Research on this plant is limited. Do not use the name as a claim.",
+  "tags": [
+   "Tradition: African",
+   "Tradition: Indigenous",
+   "Traditional use"
+  ],
+  "body1": ""
  },
  {
   "name": "Dandelion Root",
@@ -248,6 +229,25 @@
   "what": "The whole plant is edible. The root is roasted and used as a coffee substitute, and the leaves are eaten in salads."
  },
  {
+  "name": "Kigelia",
+  "latin": "Kigelia africana",
+  "photo": "",
+  "cat": "Africa",
+  "what": "The sausage tree of East and southern Africa. Its fruit and bark are used in traditional skin preparations.",
+  "trad": "Traditionally used on the skin in East and southern Africa. Internal use is not traditional practice.",
+  "how": "For skin use only: soak a small piece of dried bark in warm water for 20 minutes, cool, and apply.",
+  "check": [
+   "Do not take internally.",
+   "Pregnancy."
+  ],
+  "extra": "Patch test on a small area first.",
+  "tags": [
+   "Tradition: African",
+   "Tradition: Indigenous",
+   "Traditional use"
+  ]
+ },
+ {
   "name": "Ashwagandha",
   "latin": "Withania somnifera",
   "photo": "media/herbs/ashwagandha.jpg",
@@ -271,6 +271,29 @@
   "what": "A shrub whose root is used in Ayurvedic medicine. It is one of the most studied herbs for stress and sleep, though the studies are small and short."
  },
  {
+  "name": "Moringa",
+  "latin": "Moringa oleifera",
+  "photo": "media/herbs/moringa.jpg",
+  "headline": "A tree whose leaves are eaten as food and made into tea or powder.",
+  "body1": "A tree whose leaves are eaten as food and made into tea or powder. The leaves are rich in vitamins and minerals.",
+  "body2": "Traditionally eaten across Africa and South Asia as a nutritious food and tonic.",
+  "how": "Add 1 tsp dried moringa leaf powder to warm water, smoothies or soups. Fresh leaves can be lightly steamed and eaten as a vegetable. Start with small amounts and build up. the nutrient density is high and the body adjusts.",
+  "tags": [
+   "Leaf",
+   "Tradition: African",
+   "Traditional use"
+  ],
+  "check": [
+   "You take diabetes or blood pressure medicines.",
+   "You take thyroid medicine.",
+   "You are pregnant. Moringa root and bark have been used traditionally to bring on labour, so avoid them in pregnancy.",
+   "You have a bleeding disorder or take blood thinners."
+  ],
+  "extra": "Use the leaves only. The root, bark, seed and flower contain compounds that are not safe in large amounts.",
+  "trad": "Traditionally eaten across Africa and South Asia as a nutritious food and tonic.",
+  "what": "A tree whose leaves are eaten as food and made into tea or powder. The leaves are rich in vitamins and minerals."
+ },
+ {
   "name": "Lemon Balm",
   "latin": "Melissa officinalis",
   "photo": "media/herbs/lemon-balm.jpg",
@@ -291,6 +314,29 @@
   "extra": "Do not boil the leaves, which weakens the aroma and the active oils. Steep instead.",
   "trad": "Traditionally taken in the evening to help people wind down. It is one of the gentler calming herbs.",
   "what": "A lemon scented member of the mint family. The leaves make a light, pleasant tea."
+ },
+ {
+  "name": "Hibiscus",
+  "latin": "Hibiscus sabdariffa",
+  "photo": "",
+  "headline": "A deep red flower whose calyces make a tart, red tea.",
+  "body1": "A deep red flower whose calyces make a tart, red tea. Common in East Africa and the Caribbean.",
+  "body2": "Traditionally drunk cold or hot as a refreshing tea.",
+  "how": "Steep 1 to 2 teaspoons dried hibiscus calyces in 250 ml hot water for 5 to 10 minutes. Serve hot or cold, lightly sweetened if you wish.",
+  "tags": [
+   "Flower",
+   "Tradition: African",
+   "Traditional use"
+  ],
+  "check": [
+   "You have low blood pressure, or take blood pressure medicines, as hibiscus can lower blood pressure.",
+   "You take diabetes medicines.",
+   "You are pregnant.",
+   "You take paracetamol. Large amounts of hibiscus may affect how the liver handles it."
+  ],
+  "extra": "Drink in moderate amounts.",
+  "trad": "Traditionally drunk cold or hot as a refreshing tea.",
+  "what": "A deep red flower whose calyces make a tart, red tea. Common in East Africa and the Caribbean."
  },
  {
   "name": "Oat Straw",
@@ -332,29 +378,6 @@
   "extra": "Only the flowers are used. Raw or unripe berries, leaves, bark and seeds contain compounds that can make you unwell. Cooked, ripe berries are safe in food.",
   "trad": "Traditionally used in teas and cordials during colds and in the cold season.",
   "what": "The flower clusters of the elder tree, picked in late spring. The flowers are the part used in tea and cordial."
- },
- {
-  "name": "Moringa",
-  "latin": "Moringa oleifera",
-  "photo": "media/herbs/moringa.jpg",
-  "headline": "A tree whose leaves are eaten as food and made into tea or powder.",
-  "body1": "A tree whose leaves are eaten as food and made into tea or powder. The leaves are rich in vitamins and minerals.",
-  "body2": "Traditionally eaten across Africa and South Asia as a nutritious food and tonic.",
-  "how": "Add 1 tsp dried moringa leaf powder to warm water, smoothies or soups. Fresh leaves can be lightly steamed and eaten as a vegetable. Start with small amounts and build up. the nutrient density is high and the body adjusts.",
-  "tags": [
-   "Leaf",
-   "Africa",
-   "Traditional use"
-  ],
-  "check": [
-   "You take diabetes or blood pressure medicines.",
-   "You take thyroid medicine.",
-   "You are pregnant. Moringa root and bark have been used traditionally to bring on labour, so avoid them in pregnancy.",
-   "You have a bleeding disorder or take blood thinners."
-  ],
-  "extra": "Use the leaves only. The root, bark, seed and flower contain compounds that are not safe in large amounts.",
-  "trad": "Traditionally eaten across Africa and South Asia as a nutritious food and tonic.",
-  "what": "A tree whose leaves are eaten as food and made into tea or powder. The leaves are rich in vitamins and minerals."
  },
  {
   "name": "Basil",
@@ -547,28 +570,5 @@
   "extra": "Stop if the skin reddens or itches.",
   "trad": "Traditionally used on the skin for minor scrapes and irritation, and as a herbal tea.",
   "what": "A bright orange flower, also called pot marigold. The petals are used in teas and skin preparations."
- },
- {
-  "name": "Hibiscus",
-  "latin": "Hibiscus sabdariffa",
-  "photo": "",
-  "headline": "A deep red flower whose calyces make a tart, red tea.",
-  "body1": "A deep red flower whose calyces make a tart, red tea. Common in East Africa and the Caribbean.",
-  "body2": "Traditionally drunk cold or hot as a refreshing tea.",
-  "how": "Steep 1 to 2 teaspoons dried hibiscus calyces in 250 ml hot water for 5 to 10 minutes. Serve hot or cold, lightly sweetened if you wish.",
-  "tags": [
-   "Flower",
-   "Africa",
-   "Traditional use"
-  ],
-  "check": [
-   "You have low blood pressure, or take blood pressure medicines, as hibiscus can lower blood pressure.",
-   "You take diabetes medicines.",
-   "You are pregnant.",
-   "You take paracetamol. Large amounts of hibiscus may affect how the liver handles it."
-  ],
-  "extra": "Drink in moderate amounts.",
-  "trad": "Traditionally drunk cold or hot as a refreshing tea.",
-  "what": "A deep red flower whose calyces make a tart, red tea. Common in East Africa and the Caribbean."
  }
 ]
